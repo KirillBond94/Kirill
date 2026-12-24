@@ -1,909 +1,719 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-23T04:32:27.707883+00:00">
+<yml_catalog date="2026-12-24T04:29:53.391074+00:00">
   <shop>
     <offers>
-      <offer id="7111041">
-        <name>Самолет на радиоуправлении «Лайнер», световые эффекты, работает от батареек, цвет серый</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2020977536058</barcode>
-        <barcode>2900071110418</barcode>
-        <barcode>4607940425540</barcode>
-        <barcode>4650613925939</barcode>
-        <barcode>6900071110414</barcode>
-      </offer>
-      <offer id="10865326">
-        <name>Настольные игры «Новогоднее приключение», набор 2 в 1, 7+</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900108653260</barcode>
-        <barcode>4670504379375</barcode>
-        <barcode>6900108653266</barcode>
-      </offer>
-      <offer id="4271656">
-        <name>Опыты для детей «Космо лизун»</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900042716564</barcode>
-        <barcode>4670314662476</barcode>
-        <barcode>4670435301940</barcode>
-        <barcode>6900042716560</barcode>
-      </offer>
-      <offer id="5222616">
-        <name>Картина по номерам на холсте с подрамником «Малыш Корги» 20×30 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900052226169</barcode>
-        <barcode>6900052226165</barcode>
-      </offer>
-      <offer id="187153">
-        <name>Гирлянда «Нить» 1.2 м, IP20, тёмная нить, 20 ламп, свечение мульти, 220 В</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2901871530000</barcode>
-        <barcode>4610623426604</barcode>
-        <barcode>4650613950269</barcode>
-        <barcode>6901871530006</barcode>
-      </offer>
-      <offer id="9178105">
-        <name>Доска магнитно-маркерная, Calligrata SLIM, 45×60 см, в алюминиевой рамке</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900091781056</barcode>
-        <barcode>6900091781052</barcode>
-      </offer>
-      <offer id="6623301">
-        <name>Накладки на руки «Зеленый великан»</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2009009161055</barcode>
-        <barcode>2900066233016</barcode>
-        <barcode>4670314667433</barcode>
-        <barcode>4670435328459</barcode>
-        <barcode>6900066233012</barcode>
-      </offer>
-      <offer id="4822487">
-        <name>Подушка антистресс «Крутой мужик»</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900048224872</barcode>
-        <barcode>4670504372369</barcode>
-        <barcode>6900048224878</barcode>
-      </offer>
-      <offer id="2694894">
-        <name>Пружинка радуга «Единорог», форма звезда d=5 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900026948943</barcode>
-        <barcode>4610390598917</barcode>
-        <barcode>4650613926080</barcode>
-        <barcode>6900026948949</barcode>
-      </offer>
-      <offer id="9405638">
-        <name>Шар желаний «Предсказания судьбы», гадание</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900094056380</barcode>
-        <barcode>6900094056386</barcode>
-      </offer>
-      <offer id="10843338">
-        <name>Мялка «Кошачья лапка», с блёстками, цвет МИКС</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900108433381</barcode>
-        <barcode>4650613906174</barcode>
-        <barcode>6900108433387</barcode>
-      </offer>
-      <offer id="5161598">
-        <name>Электронная головоломка ZABIAKA «Монстрики»,168 персонажей, на блистере, МИКС</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900051615988</barcode>
-        <barcode>6900051615984</barcode>
-      </offer>
-      <offer id="3891976">
-        <name>Аппликации пластилином «Для малышей. Зайчик», 12 стр.</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+      <offer id="10870525">
+        <name>Ёлочная игрушка «Зимнее волшебство. Льдинка» единорог, 10×10.5 см, прозрачный</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <oshiptag color="green">2</oshiptag>
-        <barcode>2000447155194</barcode>
-        <barcode>2900038919764</barcode>
-        <barcode>4650613964518</barcode>
-        <barcode>6900038919760</barcode>
-        <barcode>9785001246091</barcode>
+        <barcode>2900108705259</barcode>
+        <barcode>6900108705255</barcode>
       </offer>
-      <offer id="10471806">
-        <name>Костюм детский: боди, комбинезон «Крошка Я. Еловые веточки», рост 68-74 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900104718062</barcode>
-        <barcode>4650338479489</barcode>
-        <barcode>6900104718068</barcode>
+      <offer id="3601743">
+        <name>Настольная игра для детей Лас Играс KIDS «Детектор лжи», с током, работает от батареек, 2-4 игрока, 8+</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900036017431</barcode>
+        <barcode>4670314659513</barcode>
+        <barcode>4670435347320</barcode>
+        <barcode>6900036017437</barcode>
       </offer>
-      <offer id="9285351">
-        <name>Миска для грызунов «Хомяки», 65 мл, 6.3×4.5 см, керамика, бежевая с принтом</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2037818324446</barcode>
-        <barcode>2900092853516</barcode>
-        <barcode>6900092853512</barcode>
+      <offer id="9037178">
+        <name>Фляжка Мастер К, 240 мл, 3 стопки и воронка, в чехле, 8 oz, нержавеющая сталь, экокожа, красная</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900090371784</barcode>
+        <barcode>6900090371780</barcode>
       </offer>
-      <offer id="9750091">
-        <name>Мягкая игрушка «Гусь: Токсик», 35 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900097500910</barcode>
-        <barcode>4670314604520</barcode>
-        <barcode>6900097500916</barcode>
+      <offer id="9627004">
+        <name>Брошь «Молекула», ДНК, цвет золото</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900096270043</barcode>
+        <barcode>6900096270049</barcode>
       </offer>
-      <offer id="1396417">
-        <name>Квест-игра по поиску подарка «Самый лучший день», 12 подсказок, письмо, 14+</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2000445904183</barcode>
-        <barcode>2900013964178</barcode>
-        <barcode>6900013964174</barcode>
+      <offer id="5491829">
+        <name>Блок с липким краем 51 мм × 76 мм, 400 листов, флуоресцентные, 5 цветов</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900054918291</barcode>
+        <barcode>6900054918297</barcode>
+      </offer>
+      <offer id="7335837">
+        <name>Машина металлическая DODGE CHALLENGER SRT DEMON, 1:64, цвет чёрный</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2000167275455</barcode>
+        <barcode>2900073358375</barcode>
+        <barcode>4650613918139</barcode>
+        <barcode>4680741780322</barcode>
+        <barcode>6900073358371</barcode>
+      </offer>
+      <offer id="6935249">
+        <name>Кубики - дайсы для ДнД Время игры «Алмаз», набор 7 шт.</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900069352493</barcode>
+        <barcode>6900069352499</barcode>
       </offer>
       <offer id="10924681">
         <name>Настольная игра Лас Играс KIDS «Хоп Шар»</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2900109246812</barcode>
         <barcode>4630718347294</barcode>
         <barcode>4670435373831</barcode>
         <barcode>6900109246818</barcode>
       </offer>
-      <offer id="9256457">
-        <name>Носки мужские в банке «Настоящий мужчина», подарочные, чёрные, 43-45 р-р</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <oshiptag color="green">2</oshiptag>
-        <barcode>2900092564573</barcode>
-        <barcode>4640561800181</barcode>
-        <barcode>6900092564579</barcode>
+      <offer id="5031548">
+        <name>Новогодние фанты «Новый год: Новогодние. Подвижные», 20 карт, 6+</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2022657005052</barcode>
+        <barcode>2900050315483</barcode>
+        <barcode>4670504374219</barcode>
+        <barcode>6900050315489</barcode>
       </offer>
       <offer id="10646412">
         <name>Детский ночник «Злая подружка», свет</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2900106464127</barcode>
         <barcode>4650613949355</barcode>
         <barcode>6900106464123</barcode>
       </offer>
       <offer id="7004498">
         <name>Переноска прямоугольная, 21.3×14×14.5 см, розовая</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2037036349344</barcode>
         <barcode>2900070044981</barcode>
         <barcode>6900070044987</barcode>
       </offer>
-      <offer id="10333662">
-        <name>Офисный пластилин многоразового использования, 50 грамм</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900103336625</barcode>
-        <barcode>6900103336621</barcode>
+      <offer id="10200033">
+        <name>Ручка - прикол шариковая Calligrata «Барби», пушистый шар розовый</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <oshiptag color="green">3</oshiptag>
+        <barcode>2900102000336</barcode>
+        <barcode>6900102000332</barcode>
       </offer>
-      <offer id="9668604">
-        <name>Соляной брикет куб «Кедр» 200 г «Добропаровъ»</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <oshiptag color="green">2</oshiptag>
-        <barcode>2900096686042</barcode>
-        <barcode>6900096686048</barcode>
+      <offer id="9517184">
+        <name>Книга творческих занятий «Клёвые девчонки», с наклейками, 64 стр.</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900095171846</barcode>
+        <barcode>6900095171842</barcode>
+        <barcode>9785001926900</barcode>
       </offer>
-      <offer id="10127828">
-        <name>Альбом 250 наклеек «Мемные котики»</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900101278286</barcode>
-        <barcode>6900101278282</barcode>
-        <barcode>9785002321339</barcode>
+      <offer id="3950981">
+        <name>Книга с наклейками многоразовыми «Морские животные»</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2000447155002</barcode>
+        <barcode>2900039509810</barcode>
+        <barcode>6900039509816</barcode>
+        <barcode>9785001246442</barcode>
       </offer>
-      <offer id="11067023">
-        <name>Воздушные шары латексные 12" «Царица», набор 12 штук</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900110670231</barcode>
-        <barcode>6900110670237</barcode>
+      <offer id="11067026">
+        <name>Воздушные шары латексные 12" «С Крещением! Яркий праздник», набор 25 штук</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900110670262</barcode>
+        <barcode>6900110670268</barcode>
       </offer>
-      <offer id="9642115">
-        <name>Гирлянда «Сеть-ёлка» 1×1 м, IP20, тёмная нить, 90 LED, свечение белое, 8 режимов, 220 В</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900096421155</barcode>
-        <barcode>4650613951143</barcode>
-        <barcode>6900096421151</barcode>
+      <offer id="3556815">
+        <name>Гирлянда «Нить» 20 м, IP20, тёмная нить, 200 LED, свечение фиолетовое, 8 режимов, 220 В</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900035568156</barcode>
+        <barcode>4610623426963</barcode>
+        <barcode>4650613950092</barcode>
+        <barcode>6900035568152</barcode>
       </offer>
-      <offer id="4435691">
-        <name>Изолента, водонепроницаемая, ПВХ, прозрачная, 10×142 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900044356911</barcode>
-        <barcode>6900044356917</barcode>
+      <offer id="670033">
+        <name>Кисти художественные для рисования, щетина, 12 штук: № 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, плоские, деревянная ручка, международный размер</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2906700330004</barcode>
+        <barcode>6906700330000</barcode>
       </offer>
-      <offer id="9826992">
-        <name>Стриппер ТУНДРА, для зачистки оптоволокна, трех слоев 1.6 - 3.0 мм, 600-900 мкм, 250 мкм</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2909826992002</barcode>
-        <barcode>6909826992008</barcode>
+      <offer id="9234527">
+        <name>Лента клейкая ТУНДРА, противоскользящая, черная 50 мм × 5 м</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900092345271</barcode>
+        <barcode>6900092345277</barcode>
       </offer>
-      <offer id="7124051">
-        <name>Подарочный набор «Самая красивая»: ежедневник 80 листов и ручка</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900071240511</barcode>
-        <barcode>6900071240517</barcode>
+      <offer id="10667565">
+        <name>Комикс «Долгожданная встреча», А4, 20 стр.</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900106675653</barcode>
+        <barcode>6900106675659</barcode>
+        <barcode>9785002325696</barcode>
       </offer>
-      <offer id="9755193">
-        <name>Карнавальный новогодний набор «Волшебная снегурочка»: шапка, варежки, р. 52-54 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900097551936</barcode>
-        <barcode>4620392427160</barcode>
-        <barcode>6900097551932</barcode>
-      </offer>
-      <offer id="10902663">
-        <name>Картонная интерактивная книга «Самые-самые!», 10 стр.</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900109026636</barcode>
-        <barcode>6900109026632</barcode>
-        <barcode>9785002650323</barcode>
-      </offer>
-      <offer id="10772029">
-        <name>Говорящая книга «Мир вокруг меня»</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900107720291</barcode>
-        <barcode>6900107720297</barcode>
-        <barcode>9785002326303</barcode>
-      </offer>
-      <offer id="10930886">
-        <name>УЦЕНКА Кошелек детский на липучке, синий, «Машинка»</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900109308862</barcode>
-        <barcode>6900109308868</barcode>
-      </offer>
-      <offer id="10450992">
-        <name>Портмоне-клатч мужской на молнии TEXTURA, два отделения, с ручкой, коричневое</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900104509929</barcode>
-        <barcode>6900104509925</barcode>
-      </offer>
-      <offer id="11039348">
-        <name>Лента атласная, набор «Неон» 5 шт., 20 мм, 23±1 м, разноцветная</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900110393482</barcode>
-        <barcode>6900110393488</barcode>
-      </offer>
-      <offer id="9123803">
-        <name>Грузовик металлический УРАЛ «МЧС», инерция, масштаб 1:43</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900091238031</barcode>
-        <barcode>4607940427025</barcode>
-        <barcode>4630718346099</barcode>
-        <barcode>4650613916524</barcode>
-        <barcode>6900091238037</barcode>
-      </offer>
-      <offer id="10398889">
-        <name>Карта желаний, с наклейками</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900103988893</barcode>
-        <barcode>6900103988899</barcode>
-      </offer>
-      <offer id="7070782">
-        <name>Набор для опытов «Картофельная батарейка»</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2020937878372</barcode>
-        <barcode>2900070707824</barcode>
-        <barcode>4670314655386</barcode>
-        <barcode>4670435304682</barcode>
-        <barcode>6900070707820</barcode>
-      </offer>
-      <offer id="5122782">
-        <name>Напальчники для больших пальцев ног, дышащий, силиконовые, 4×2.5 см, пара, белые</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900051227822</barcode>
-        <barcode>6900051227828</barcode>
-      </offer>
-      <offer id="9853463">
-        <name>Настольная игра для компании «Пьяная рулетка», алкогольная, d=30 см, бутылка 9 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2909853463001</barcode>
-        <barcode>6900098534637</barcode>
-        <barcode>6909853463007</barcode>
-      </offer>
-      <offer id="10917284">
-        <name>Пирамидка - сортер, детская развивающая</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900109172845</barcode>
-        <barcode>4650613945784</barcode>
-        <barcode>6900109172841</barcode>
-      </offer>
-      <offer id="1722973">
-        <name>Набор соединителей пластиковых для пистолета-маркиратора, 5000 шт., длина 5 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900017229730</barcode>
-        <barcode>6900017229736</barcode>
-      </offer>
-      <offer id="653237">
-        <name>Плёнка самоклеящаяся, 0.45×3 м, 50 мкм, прозрачная глянцевая</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2906532370001</barcode>
-        <barcode>6906532370007</barcode>
-      </offer>
-      <offer id="3528221">
-        <name>Полкодержатель P108GP, до 8 мм, цвет золото, 4 шт.</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900035282212</barcode>
-        <barcode>6900035282218</barcode>
-      </offer>
-      <offer id="7336802">
-        <name>Гравюры для девочек, набор для творчества, голографический фон, 10 гравюр</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900073368022</barcode>
-        <barcode>6900073368028</barcode>
-        <barcode>9785001459415</barcode>
-      </offer>
-      <offer id="1827320">
-        <name>Тряпка для мытья автомобиля, Grand Caratt, микрофибра, 200 г/м², 20×30 см, набор 3 шт.</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900018273206</barcode>
-        <barcode>6900018273202</barcode>
-      </offer>
-      <offer id="5072938">
-        <name>Скатерть новогодняя «Этель» Golden Christmas, d=150±3 см с ГМВО, 100% хлопок, саржа 190 г/м²</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900050729389</barcode>
-        <barcode>4630103518308</barcode>
-        <barcode>4680161070010</barcode>
-        <barcode>6900050729385</barcode>
-      </offer>
-      <offer id="4661027">
-        <name>Стержни для клеевого пистолета ТУНДРА, 7×100 мм, 50 шт.</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900046610271</barcode>
-        <barcode>6900046610277</barcode>
-      </offer>
-      <offer id="7435739">
-        <name>Рабочие тетради для детей 3-5 лет, набор 5 шт., Бортникова Е.Ф.</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900074357391</barcode>
-        <barcode>6900074357397</barcode>
-        <barcode>9785978013719</barcode>
-      </offer>
-      <offer id="9728556">
-        <name>Фигурка динозавра «Кусачка», 20 видов, цвет МИКС</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900097285565</barcode>
-        <barcode>4610390592168</barcode>
-        <barcode>4670435337109</barcode>
-        <barcode>6900097285561</barcode>
-      </offer>
-      <offer id="10657349">
-        <name>Формы для шоколада, набор 2 шт., силикон, 23×12 см, прозрачные</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900106573492</barcode>
-        <barcode>6900106573498</barcode>
-      </offer>
-      <offer id="9218032">
-        <name>Ценники на верёвке, 100 шт. отверстие 4 мм, 3×4 см, белый</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900092180322</barcode>
-        <barcode>6900092180328</barcode>
-      </offer>
-      <offer id="9900956">
-        <name>Бегунок для металлической молнии, №5, «Самолёт», 10 шт., цвет никель</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900099009565</barcode>
-        <barcode>6900099009561</barcode>
-      </offer>
-      <offer id="3374377">
-        <name>Купюрница «Богатства», подарочная, 18×10×3 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900033743777</barcode>
-        <barcode>6900033743773</barcode>
-      </offer>
-      <offer id="3622220">
-        <name>Шкатулка книга-сейф «Париж. Эйфелева башня. Бабочки», дерево, искусственная кожа, 21×13×5 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900036222200</barcode>
-        <barcode>6900036222206</barcode>
-      </offer>
-      <offer id="10902147">
-        <name>Подарочный набор: гель для душа, крем для тела и пена для ванны, URAL LAB</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900109021471</barcode>
-        <barcode>4650552491021</barcode>
-        <barcode>6900109021477</barcode>
-      </offer>
-      <offer id="1275685">
-        <name>Кружево эластичное, 58±2 мм, 10±1 м, чёрное</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900012756859</barcode>
-        <barcode>6900012756855</barcode>
-      </offer>
-      <offer id="547006">
-        <name>Бигуди «Бумеранг», d=1.5 см, 24 см, 6 шт., МИКС</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2905470060005</barcode>
-      </offer>
-      <offer id="10421866">
-        <name>Макет оружия «Сувенирный лук Геншин», подвесной, брелок - обвес на сумку, 26 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900104218661</barcode>
-        <barcode>6900104218667</barcode>
-      </offer>
-      <offer id="452414">
-        <name>Гирлянда - растяжка фольгированная «Звёздочки» d=22×22 см, 240 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2904524140007</barcode>
-      </offer>
-      <offer id="6117298">
-        <name>Ёлочная игрушка «Домик с Дедом Морозом и машиной» 6.5×9×13 см, подвеска, от батареек, свечение тёплое белое</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900061172983</barcode>
-        <barcode>6900061172989</barcode>
-      </offer>
-      <offer id="9295881">
-        <name>Подставка для ёлки, d=50 мм, h=23 см, разборная, металл</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900092958815</barcode>
-        <barcode>4640010530010</barcode>
-        <barcode>6900092958811</barcode>
-      </offer>
-      <offer id="10114556">
-        <name>Лоскут c мехом на трикотажной основе, 50×50 см, цвет терракотовый</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900101145564</barcode>
-        <barcode>6900101145560</barcode>
-      </offer>
-      <offer id="9685841">
-        <name>Бокал средневековый «Герб», 200 мл, нержавеющая сталь, серый</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2038477906936</barcode>
-        <barcode>2039047012514</barcode>
-        <barcode>2900096858418</barcode>
-        <barcode>4660712338783</barcode>
-        <barcode>6900096858414</barcode>
-      </offer>
-      <offer id="11090733">
-        <name>Картхолдер магнитный на телефон, экокожа, чёрный</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900110907337</barcode>
-        <barcode>6900110907333</barcode>
-      </offer>
-      <offer id="10882927">
-        <name>Гель для душа «С Новым годом», vanilla milkshake, набор 2 шт. × 200 мл, URAL LAB</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900108829276</barcode>
-        <barcode>4620451695318</barcode>
-        <barcode>6900108829272</barcode>
-      </offer>
-      <offer id="10969196">
-        <name>Набор досок для лепки 3 штуки, А3, А4, А5, «Эконом», 600 мкм, белый</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <oshiptag color="green">2</oshiptag>
-        <barcode>2900109691964</barcode>
-        <barcode>6900109691960</barcode>
-      </offer>
-      <offer id="10538152">
-        <name>Декор «Ёлочка нарядная», украшенная пластиковыми шариками, на подставке, 7×7×15 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900105381524</barcode>
-        <barcode>6900105381520</barcode>
-      </offer>
-      <offer id="10529968">
-        <name>Ёлочные шары под раскраску на новый год «Сестры», d=5.5 см, 2 шт., краски, набор для творчества</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900105299683</barcode>
-        <barcode>6900105299689</barcode>
-      </offer>
-      <offer id="11003238">
-        <name>Подарочный набор новогодний, ежедневник А5, 80 листов, ручка синяя паста «Зима подарит чудеса»</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900110032381</barcode>
-        <barcode>6900110032387</barcode>
-      </offer>
-      <offer id="10723807">
-        <name>Большая колода Ленорман «Тайны Оракула», 54 карты</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900107238079</barcode>
-        <barcode>6900107238075</barcode>
-      </offer>
-      <offer id="10975212">
-        <name>Карты Таро «Новогодняя колода», 78 шт., 16+</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900109752122</barcode>
-        <barcode>6900109752128</barcode>
+      <offer id="3951700">
+        <name>Книги картонные «Детские стихи», набор 6 шт. по 10 стр.</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2000453898245</barcode>
+        <barcode>2900039517006</barcode>
+        <barcode>6900039517002</barcode>
       </offer>
       <offer id="11102181">
         <name>Книга «200 выдающихся рекордов Гиннесса», в твёрдом переплёте, 80 стр</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2900111021810</barcode>
         <barcode>6900111021816</barcode>
         <barcode>9785002656196</barcode>
       </offer>
-      <offer id="10648866">
-        <name>Шоколадное драже новогоднее «Жду чудес», 100 г</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900106488666</barcode>
-        <barcode>6900106488662</barcode>
+      <offer id="10575115">
+        <name>Кошелёк детский на молнии «Выбражулька», цвет розовый</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900105751150</barcode>
+        <barcode>6900105751156</barcode>
       </offer>
-      <offer id="9724654">
-        <name>Коробка для муссовых пирожных 9 штук 30×30×8, Белый</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900097246542</barcode>
-        <barcode>6900097246548</barcode>
+      <offer id="10031578">
+        <name>Кондитерское золото «КондиМир»</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2039815998286</barcode>
+        <barcode>2900100315784</barcode>
+        <barcode>6900100315780</barcode>
       </offer>
-      <offer id="9705176">
-        <name>Кукла-сюрприз «Малышка Юкки», в чемодане, с заколками, МИКС</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900097051764</barcode>
-        <barcode>4630524874403</barcode>
-        <barcode>4670314628182</barcode>
-        <barcode>6900097051760</barcode>
+      <offer id="4411804">
+        <name>Пупс мягконабивной «Саша» звуковые эффекты, в костюме, цвета МИКС</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900044118045</barcode>
+        <barcode>4620392427542</barcode>
+        <barcode>4670314600270</barcode>
+        <barcode>6900044118041</barcode>
       </offer>
-      <offer id="2452162">
-        <name>Столовые приборы для торта, нож и лопатка</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900024521629</barcode>
-        <barcode>6900024521625</barcode>
+      <offer id="5383771">
+        <name>Мыло своими руками «Мир единорогов», набор для мыловарения</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2003673266863</barcode>
+        <barcode>2013263823086</barcode>
+        <barcode>2900053837715</barcode>
+        <barcode>4610570297692</barcode>
+        <barcode>6900053837711</barcode>
       </offer>
-      <offer id="6630527">
-        <name>Настольная игра «Тёмная история», 2-4 игрока, 5+</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2013271218089</barcode>
-        <barcode>2014474287681</barcode>
-        <barcode>2900066305270</barcode>
-        <barcode>4670435369551</barcode>
-        <barcode>6900066305276</barcode>
+      <offer id="5231233">
+        <name>Книга-вырезалка «Бумажные динозаврики», 8 поделок, 20 стр., формат А4</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2000177052244</barcode>
+        <barcode>2900052312336</barcode>
+        <barcode>6900052312332</barcode>
+        <barcode>9785001455240</barcode>
       </offer>
-      <offer id="11002173">
-        <name>Коробка подарочная складная «Новогоднее желание», 31×24.5×8 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900110021736</barcode>
-        <barcode>6900110021732</barcode>
+      <offer id="11058549">
+        <name>Набор для создания сумки из фетра «Медвежонок», 22×16×5 см</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900110585498</barcode>
+        <barcode>6900110585494</barcode>
       </offer>
-      <offer id="11002167">
-        <name>Коробка подарочная складная «Сказочного Нового года», 31×24.5×8 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900110021675</barcode>
-        <barcode>6900110021671</barcode>
+      <offer id="3698217">
+        <name>Открывашка для пива на магните «Любитель пива», d=7 см</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900036982173</barcode>
+        <barcode>6900036982179</barcode>
       </offer>
-      <offer id="10338161">
-        <name>Пакет подарочный новогодний крафтовый «Пакет с сюрпризом», 28×32×15 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2054853436828</barcode>
-        <barcode>2900103381618</barcode>
-        <barcode>6900103381614</barcode>
+      <offer id="3278983">
+        <name>Ошейник, 71×5 см, ОШ 55-65 см, четырёхслойный, светоотражающий, с вертлюгом, чёрный</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2037082265391</barcode>
+        <barcode>2900032789837</barcode>
+        <barcode>6900032789833</barcode>
       </offer>
-      <offer id="6495940">
-        <name>Доска разделочная для рыбы Adelica, 34×13×2 см, пропитана маслом, дерево берёза</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2000064959403</barcode>
-        <barcode>2037501444437</barcode>
-        <barcode>2900064959406</barcode>
-        <barcode>2920064959404</barcode>
-        <barcode>6900064959402</barcode>
+      <offer id="10867659">
+        <name>Пена для ванны One, two, Christmas tree, 300 мл, аромат: новогодняя ель, Ural Lab Winter Melody</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900108676597</barcode>
+        <barcode>4610456947697</barcode>
+        <barcode>6900108676593</barcode>
       </offer>
-      <offer id="577163">
-        <name>Скакалка спортивная ONLYTOP, 2.8 м, регулируемая, со счётчиком, МИКС</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2905771630006</barcode>
+      <offer id="10185935">
+        <name>Пенал школьный на молнии Calligrata «Футбол», 2 отделения, черный</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900101859355</barcode>
+        <barcode>6900101859351</barcode>
       </offer>
-      <offer id="9079458">
-        <name>Антистресс мялка-сквиш скользун с жидкостью «Попробуй удержи», цвет МИКС</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900090794583</barcode>
-        <barcode>4650613900073</barcode>
-        <barcode>6900090794589</barcode>
+      <offer id="4785573">
+        <name>Раскраска-гигант детская «День в зоопарке», 59×84 см</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2000468704029</barcode>
+        <barcode>2900047855732</barcode>
+        <barcode>6900047855738</barcode>
+        <barcode>9785001451990</barcode>
       </offer>
-      <offer id="494384">
-        <name>Табло для бадминтона, волейбола, настольного тенниса</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2010983420045</barcode>
-        <barcode>2904943840007</barcode>
+      <offer id="10417656">
+        <name>Рюкзак детский для девочки с карманом, 23×19×6 см</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900104176565</barcode>
+        <barcode>6900104176561</barcode>
       </offer>
-      <offer id="11099111">
-        <name>Лоскут атласный, 100×150 см, синий с серебряными снежинками</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900110991114</barcode>
-        <barcode>6900110991110</barcode>
+      <offer id="11088589">
+        <name>Соль для ванны «С Новым Годом!», аромат новогодней ели, 100 г, Чистое счастье</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900110885895</barcode>
+        <barcode>4640643811166</barcode>
+        <barcode>6900110885891</barcode>
       </offer>
-      <offer id="10627633">
-        <name>Пони «Волшебный полёт», цвет розовый</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900106276331</barcode>
-        <barcode>4650613942479</barcode>
-        <barcode>6900106276337</barcode>
+      <offer id="2380219">
+        <name>Палочки для кондитерских изделий Доляна, d=0.4 см, 20 см, набор 50 шт., бумага, белые</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900023802194</barcode>
+        <barcode>4681023495156</barcode>
+        <barcode>6900023802190</barcode>
       </offer>
-      <offer id="10616265">
-        <name>Сувенир «Зебра», 9×6×33 см, дерево, бело-бирюзовый</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900106162658</barcode>
-        <barcode>6900106162654</barcode>
+      <offer id="10526932">
+        <name>Крючок мебельный CAPPIO FLAT, трехрожковый, цвет хром</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900105269327</barcode>
+        <barcode>6900105269323</barcode>
       </offer>
-      <offer id="7802614">
-        <name>Брошь «Императрица», награда, цветная в чернёном золоте</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900078026149</barcode>
-        <barcode>6900078026145</barcode>
+      <offer id="3482471">
+        <name>Набор для выращивания кристалла «Волшебное дерево» цвет разноцветный</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2000396127518</barcode>
+        <barcode>2900034824710</barcode>
+        <barcode>4670314650817</barcode>
+        <barcode>6900034824716</barcode>
       </offer>
-      <offer id="7004494">
-        <name>Переноска прямоугольная, 13.5×9.3×10 см, зелёный</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <oshiptag color="green">2</oshiptag>
-        <barcode>2037036349276</barcode>
-        <barcode>2900070044943</barcode>
-        <barcode>6900070044949</barcode>
+      <offer id="10958398">
+        <name>Пакет с вырубной усиленной ручкой, полиэтилен, 20×30 см, 50 мкм, жёлтый</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <oshiptag color="green">50</oshiptag>
+        <barcode>2900109583986</barcode>
+        <barcode>6900109583982</barcode>
       </offer>
-      <offer id="9785831">
-        <name>Термометр для бани и сауны «Избушка», 23×12.5 см, деревянный, «Добропаровъ»</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900097858318</barcode>
-        <barcode>6900097858314</barcode>
+      <offer id="10218372">
+        <name>Кулоны парные на цепочке «Неразлучники. Сердца с шипами», L=45 см, набор 2 шт. цвет серебро, золото</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900102183725</barcode>
+        <barcode>6900102183721</barcode>
       </offer>
-      <offer id="4855658">
-        <name>Лента ацетатная для обтяжки тортов Доляна, 40 мкр, 60 мм×15 м, прозрачная</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2000140083350</barcode>
-        <barcode>2019437409599</barcode>
-        <barcode>2900048556584</barcode>
-        <barcode>2920048556582</barcode>
-        <barcode>6900048556580</barcode>
+      <offer id="3970866">
+        <name>Набор для сортировки «Сортер - стаканчики. Животные - растушки», с пинцетом, по методике Монтессори</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900039708664</barcode>
+        <barcode>4670314645035</barcode>
+        <barcode>4670435341090</barcode>
+        <barcode>4670435359309</barcode>
+        <barcode>6900039708660</barcode>
+      </offer>
+      <offer id="9691109">
+        <name>Насадка для швабры с отжимом-центрифугой «Замша», кольцо 16 см, синяя</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900096911090</barcode>
+        <barcode>6900096911096</barcode>
+      </offer>
+      <offer id="10883954">
+        <name>УЦЕНКА Бомбочки для ванны «С Новым годом!», аромат: праздничная ель, 6×20 г, URAL LAB</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900108839541</barcode>
+        <barcode>4640643804076</barcode>
+        <barcode>6900108839547</barcode>
+      </offer>
+      <offer id="2261054">
+        <name>Бытовая техника «Телефон Мечта», звуковые эффекты</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900022610547</barcode>
+        <barcode>4670314630574</barcode>
+        <barcode>4670435319020</barcode>
+        <barcode>6900022610543</barcode>
+      </offer>
+      <offer id="10990405">
+        <name>Конверты для денег подарочные «С Новым годом!», набор 10 штук, тиснение, 11×22 см</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900109904057</barcode>
+        <barcode>6900109904053</barcode>
+      </offer>
+      <offer id="11038428">
+        <name>Леденцовые трости новогодние «Время для праздника», 3 шт.</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900110384282</barcode>
+        <barcode>6900110384288</barcode>
+      </offer>
+      <offer id="11014085">
+        <name>Кружка «С Новым годом», 350 мл, керамика, серая</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900110140857</barcode>
+        <barcode>6900110140853</barcode>
+      </offer>
+      <offer id="11003112">
+        <name>Кружка новогодняя «Снегирь», 350 мл, керамика, белая, красная</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900110031124</barcode>
+        <barcode>6900110031120</barcode>
+      </offer>
+      <offer id="7706145">
+        <name>Лента атласная «Омела», 15 мм, 23±1 м, бежевая</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900077061455</barcode>
+        <barcode>6900077061451</barcode>
+      </offer>
+      <offer id="4462081">
+        <name>Настольная игра на скорость «ОКАВОКА», 90 карт, 8+</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2013828157113</barcode>
+        <barcode>2900044620814</barcode>
+        <barcode>4670435364242</barcode>
+        <barcode>6900044620810</barcode>
+      </offer>
+      <offer id="5010506">
+        <name>Коробка подарочная, самосборная «Волшебного нового года», 30.7×22×9.5 см</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900050105060</barcode>
+        <barcode>6900050105066</barcode>
+      </offer>
+      <offer id="7321117">
+        <name>Подушка декоративная антистресс «Ля ты крыса»</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2020012783140</barcode>
+        <barcode>2900073211175</barcode>
+        <barcode>6900073211171</barcode>
+      </offer>
+      <offer id="1222203">
+        <name>Раскраска - антистресс, альбом «Волшебные узоры» 20 стр.</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2008647623031</barcode>
+        <barcode>2900012222033</barcode>
+        <barcode>6900012222039</barcode>
+      </offer>
+      <offer id="7664127">
+        <name>Робот «Танк», трансформируется</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900076641276</barcode>
+        <barcode>4650613913332</barcode>
+        <barcode>6900076641272</barcode>
+      </offer>
+      <offer id="2279956">
+        <name>Скатерть новогодняя одноразовая «Весёлого Нового Года», 180×137 см</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2000401800023</barcode>
+        <barcode>2900022799563</barcode>
+        <barcode>6900022799569</barcode>
+      </offer>
+      <offer id="11035134">
+        <name>Термос новогодний «С Новым Годом» 2027, чёрный, 450 мл</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900110351345</barcode>
+        <barcode>6900110351341</barcode>
+      </offer>
+      <offer id="10985377">
+        <name>3Д - печатная игрушка «Дракон в яйце», подвижная, цвет МИКС</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900109853775</barcode>
+        <barcode>4650613933095</barcode>
+        <barcode>6900109853771</barcode>
+      </offer>
+      <offer id="11036942">
+        <name>3Д - печатная игрушка «Новогодняя ёлка»</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900110369425</barcode>
+        <barcode>4630671903018</barcode>
+        <barcode>6900110369421</barcode>
+      </offer>
+      <offer id="11034359">
+        <name>Сувенир «Барашек - белое облако, с косынкой на шее» 6.5×6.5×9 см</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900110343593</barcode>
+        <barcode>6900110343599</barcode>
+      </offer>
+      <offer id="11054595">
+        <name>Фигурка декоративная «Клоун - чаепитие на удачу», 14×7.5×18.5 см</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900110545959</barcode>
+        <barcode>4660712390958</barcode>
+        <barcode>6900110545955</barcode>
+      </offer>
+      <offer id="11059873">
+        <name>Фигурка декоративная «Очарованная пчёлка», керамика, 6.2×5.1×6.1 см</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900110598733</barcode>
+        <barcode>6900110598739</barcode>
+      </offer>
+      <offer id="9692499">
+        <name>Дед Мороз под ёлку «Зимнее волшебство. Новогодняя игрушка с фонариком», 19 см, серебро</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900096924991</barcode>
+        <barcode>6900096924997</barcode>
+      </offer>
+      <offer id="11060882">
+        <name>Фоторамка 10×15 см Veridian, пластик, тёмное золото, пластиковый экран</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900110608821</barcode>
+        <barcode>6900110608827</barcode>
+      </offer>
+      <offer id="11013193">
+        <name>Фоторамка 35×50 см Luminara, пластик, перламутр</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900110131930</barcode>
+        <barcode>6900110131936</barcode>
+      </offer>
+      <offer id="11040928">
+        <name>Фоторамка пластик «Лофт» 40×50 см, пластиковый экран</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900110409282</barcode>
+        <barcode>4660712382571</barcode>
+        <barcode>6900110409288</barcode>
+      </offer>
+      <offer id="11045274">
+        <name>Фоторамка прозрачная 40×60 см, «Клип», пластиковый экран</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900110452745</barcode>
+        <barcode>6900110452741</barcode>
+      </offer>
+      <offer id="11039407">
+        <name>Шоколад в коробке «Счастливого Рождества», 27 г</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900110394076</barcode>
+        <barcode>6900110394072</barcode>
+      </offer>
+      <offer id="10864083">
+        <name>Бумага упаковочная бурый крафт «Советская газета», 50×70 см</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <oshiptag color="green">10</oshiptag>
+        <barcode>2900108640833</barcode>
+        <barcode>6900108640839</barcode>
+      </offer>
+      <offer id="10085625">
+        <name>Подарочный набор косметики Gentle: пена для бритья, 200 мл + лосьон после бритья, 100 мл</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2039218424504</barcode>
+        <barcode>2039242965837</barcode>
+        <barcode>2039243163508</barcode>
+        <barcode>2039243167698</barcode>
+        <barcode>2039243172593</barcode>
+        <barcode>2039498875300</barcode>
+        <barcode>2900100856256</barcode>
+        <barcode>4680117406030</barcode>
+        <barcode>6900100856252</barcode>
       </offer>
       <offer id="9534794">
         <name>Набор для проведения корпоратива «Новогодний», на Новый год,12 игр</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2900095347944</barcode>
         <barcode>6900095347940</barcode>
       </offer>
-      <offer id="10709429">
-        <name>УЦЕНКА Миска, 25×25×8 см (±1 см), бамбук</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900107094293</barcode>
-        <barcode>6900107094299</barcode>
+      <offer id="3094063">
+        <name>Одежда для пупса «Малыш», со штанишками</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900030940636</barcode>
+        <barcode>4630524870733</barcode>
+        <barcode>4670314602854</barcode>
+        <barcode>6900030940632</barcode>
       </offer>
-      <offer id="5121138">
-        <name>Книги обучающие набор в папке «Готовимся к школе», 14 шт.</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900051211388</barcode>
-        <barcode>6900051211384</barcode>
+      <offer id="7691546">
+        <name>Пакет подарочный новогодний крафтовый «Вечер у камина», S 12×15×5.5 см</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <oshiptag color="green">3</oshiptag>
+        <barcode>2900076915469</barcode>
+        <barcode>6900076915465</barcode>
       </offer>
-      <offer id="3005584">
-        <name>Серьги висячие «Шар плетёный», чёрные в золоте, 6.5 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900030055842</barcode>
-        <barcode>6900030055848</barcode>
+      <offer id="5294063">
+        <name>Цепочка для сумки, с карабинами, железная, 7×7 мм, 120 см, цвет золотой</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900052940638</barcode>
+        <barcode>6900052940634</barcode>
       </offer>
-      <offer id="10966557">
-        <name>Бутыль для кулера, 18.9 л, ПЭТ, многооборотная, с ручкой, с пробкой</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900109665576</barcode>
-        <barcode>6900109665572</barcode>
+      <offer id="9389122">
+        <name>Активити - книжка с наклейками «Про стиль и про тебя. Только для девчонок!», 28 стр.</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900093891227</barcode>
+        <barcode>6900093891223</barcode>
+        <barcode>9785001925903</barcode>
       </offer>
-      <offer id="11050566">
-        <name>Гель для душа во флаконе кола «Новогодняя» 250 мл, аромат газировки, Чистое счастье</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900110505663</barcode>
-        <barcode>6900110505669</barcode>
+      <offer id="5219659">
+        <name>Часы электронные настольные «Канис», календарь, будильник, 10.5×4.2×7.7 см, от батарейки 1×ААА</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900052196592</barcode>
+        <barcode>6900052196598</barcode>
       </offer>
-      <offer id="3584011">
-        <name>Гирлянда «Нить» 2 м, IP20, прозрачная нить, 20 LED, свечение тёплое белое, 2 режима, AAх3</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900035840115</barcode>
-        <barcode>4610623426772</barcode>
-        <barcode>4650613950146</barcode>
-        <barcode>6900035840111</barcode>
+      <offer id="5206145">
+        <name>Гирлянда «Занавес» 1.6×1.6 м, роса, IP20, серебристая нить, 160 LED, свечение мульти, 8 режимов, 220 В</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900052061456</barcode>
+        <barcode>4610623424150</barcode>
+        <barcode>4650613955165</barcode>
+        <barcode>6900052061452</barcode>
       </offer>
-      <offer id="9256433">
-        <name>Ежедневник творческого человека с заданиями А5, 120 л. В твердой обложке «Панда»</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900092564337</barcode>
-        <barcode>6900092564333</barcode>
+      <offer id="10514217">
+        <name>Ёлочная игрушка «Зимнее волшебство. Виолончель» пластик, 17×7 см, белый</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <oshiptag color="green">3</oshiptag>
+        <barcode>2900105142170</barcode>
+        <barcode>6900105142176</barcode>
       </offer>
-      <offer id="9945899">
-        <name>Ёлочная игрушка «Пингвинёнок» h=6.3 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900099458998</barcode>
-        <barcode>4607032675303</barcode>
-        <barcode>6900099458994</barcode>
+      <offer id="9366316">
+        <name>Калимба «Кошечка», 8 язычков, 5.5×7.5×1.8 см, дерево, Music Life</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900093663169</barcode>
+        <barcode>6900093663165</barcode>
       </offer>
-      <offer id="5043528">
-        <name>Звезда на ёлку (верхушка) мерцающий узор, 18×20 см, белый</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <oshiptag color="green">2</oshiptag>
-        <barcode>2900050435280</barcode>
-        <barcode>6900050435286</barcode>
+      <offer id="10931026">
+        <name>Набор для опытов ЭВРИКИ «Мой мини-сад», арбуз</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900109310261</barcode>
+        <barcode>6900109310267</barcode>
       </offer>
-      <offer id="120414">
-        <name>Набор пирата «Смотровой», 5 предметов</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2901204140005</barcode>
-        <barcode>4670314666207</barcode>
-        <barcode>4670435332876</barcode>
-        <barcode>6901204140001</barcode>
+      <offer id="10511124">
+        <name>Развивающая игра на скорость «Найди кота», 61 карта, 3+</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900105111244</barcode>
+        <barcode>6900105111240</barcode>
       </offer>
-      <offer id="10856396">
-        <name>Музыкальная игрушка ZABIAKA «Весёлая бабочка», бирюзовая</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900108563965</barcode>
-        <barcode>4650613936485</barcode>
-        <barcode>6900108563961</barcode>
+      <offer id="10419731">
+        <name>Настольная игра новогодняя «Новый год: Мафия. Герои сказок против злодеев», 36 карт, 8+</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900104197317</barcode>
+        <barcode>4670435364167</barcode>
+        <barcode>6900104197313</barcode>
       </offer>
-      <offer id="11042175">
-        <name>Календарь 2027, настенный, А1 «Природа»</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <oshiptag color="green">10</oshiptag>
-        <barcode>2900110421758</barcode>
-        <barcode>6900110421754</barcode>
+      <offer id="7691541">
+        <name>Пакет подарочный новогодний крафтовый «В ожидании чуда», S 12×15×5.5 см</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <oshiptag color="green">3</oshiptag>
+        <barcode>2900076915414</barcode>
+        <barcode>6900076915410</barcode>
       </offer>
-      <offer id="10700545">
-        <name>Кофеварка гейзерная Magistro «Мрамор», 300 мл, на 6 чашек, алюминий, серая</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900107005459</barcode>
-        <barcode>4660712367615</barcode>
-        <barcode>6900107005455</barcode>
+      <offer id="10938672">
+        <name>Серьги «Морской мир», рыба, серые в золоте</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900109386723</barcode>
+        <barcode>6900109386729</barcode>
       </offer>
-      <offer id="10969336">
-        <name>Краситель натуральный, пищевой, растительный, угольный, чёрный, 10 г</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2010411544008</barcode>
-        <barcode>2900109693364</barcode>
-        <barcode>6900109693360</barcode>
+      <offer id="9103461">
+        <name>Уплотнитель щеточный самоклеящийся ТУНДРА, 9×5 мм, коричневый, 10 м</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900091034619</barcode>
+        <barcode>6900091034615</barcode>
       </offer>
-      <offer id="292830">
-        <name>Головоломка Игры разума Puzzle «Кубик-змейка»</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2902928300003</barcode>
+      <offer id="10863484">
+        <name>Наклейки интерьерные «Новогодние», со светящимся слоем, 35×50 см, 2 листа</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900108634849</barcode>
+        <barcode>6900108634845</barcode>
       </offer>
-      <offer id="7691502">
-        <name>Пакет подарочный новогодний крафтовый «К тебе с подарком», MS 18×23×10 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <oshiptag color="green">2</oshiptag>
-        <barcode>2900076915025</barcode>
-        <barcode>6900076915021</barcode>
+      <offer id="9932946">
+        <name>Машинка для кукол «Веселое путешествие»</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900099329465</barcode>
+        <barcode>4620588827040</barcode>
+        <barcode>4670435376801</barcode>
+        <barcode>6900099329461</barcode>
       </offer>
-      <offer id="10365481">
-        <name>Пакет подарочный новогодний крафтовый «С Новым годом», MS 18×23×10 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <oshiptag color="green">2</oshiptag>
-        <barcode>2900103654811</barcode>
-        <barcode>6900103654817</barcode>
+      <offer id="9494246">
+        <name>Кольцо для карниза, разъёмное, d=28/33 мм, цвет серебряный</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <oshiptag color="green">100</oshiptag>
+        <barcode>2900094942461</barcode>
+        <barcode>6900094942467</barcode>
       </offer>
-      <offer id="1112092">
-        <name>Стакан граненый «Антистресс», 250 мл</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900011120927</barcode>
-        <barcode>6900011120923</barcode>
-        <barcode>6930011120920</barcode>
+      <offer id="9622116">
+        <name>Игрушка для детей «Slime лаборатория» Влад А4, магнитный, 100 г</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900096221168</barcode>
+        <barcode>4610092610894</barcode>
+        <barcode>6900096221164</barcode>
       </offer>
-      <offer id="10718741">
-        <name>Аксессуар на панель «Пиратский корабль» на водной основе, черный</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900107187414</barcode>
-        <barcode>6900107187410</barcode>
+      <offer id="5266373">
+        <name>Обучающий планшет «Учим буквы и цифры», звуковые эффекты</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2005100533203</barcode>
+        <barcode>2900052663735</barcode>
+        <barcode>4670314649309</barcode>
+        <barcode>4670435317989</barcode>
+        <barcode>6900052663731</barcode>
       </offer>
-      <offer id="9717878">
-        <name>Гирлянда «Нить» 1 м роса, IP20, серебристая нить, 10 LED, 3 режима, батарейки AG13×3 (в комплекте), свечение мульти</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900097178782</barcode>
-        <barcode>4610623424570</barcode>
-        <barcode>4630718339220</barcode>
-        <barcode>4650613954601</barcode>
-        <barcode>6900097178788</barcode>
+      <offer id="10959271">
+        <name>Карандаш механический, с резиновым держателем синим, узел 0.7 мм</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900109592711</barcode>
+        <barcode>6900109592717</barcode>
       </offer>
-      <offer id="3556770">
-        <name>Гирлянда «Нить» 5 м, IP20, тёмная нить, 50 LED, 8 режимов, 220 В, свечение красное</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900035567708</barcode>
-        <barcode>4650613949737</barcode>
-        <barcode>6900035567704</barcode>
-      </offer>
-      <offer id="9682995">
-        <name>Заглушка в ремень безопасности, кожа</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900096829951</barcode>
-        <barcode>6900096829957</barcode>
-      </offer>
-      <offer id="9530646">
-        <name>Деревянное оружие, детское сувенирное «Зеленый», топор орка, 11.9×25.6 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900095306460</barcode>
-        <barcode>6900095306466</barcode>
+      <offer id="1668283">
+        <name>Горшок декоративный для цветов «Голова», керамический, 1.3 л, 16×16×14 см, белый</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900016682833</barcode>
+        <barcode>6900016682839</barcode>
       </offer>
       <offer id="789522">
         <name>Клей-роллер канцелярский ErichKrause, 50 мл, с роликовым аппликатором, подходит для бумаги, картона и ткани, морозостойкий</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <oshiptag color="green">2</oshiptag>
         <barcode>2907895220002</barcode>
         <barcode>4041485028772</barcode>
@@ -911,446 +721,265 @@
       </offer>
       <offer id="10571537">
         <name>Энциклопедия в твёрдом переплёте «Строение тела человека», 128 стр.</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2900105715374</barcode>
         <barcode>6900105715370</barcode>
         <barcode>9785002324743</barcode>
       </offer>
-      <offer id="10869352">
-        <name>Конструктор 3Д из мини блоков UNICON «Снеговичок», 419 деталей</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900108693525</barcode>
-        <barcode>4650613924925</barcode>
-        <barcode>6900108693521</barcode>
-      </offer>
-      <offer id="3006314">
-        <name>Крем защитный для рук Аманд, 450 мл</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900030063144</barcode>
-        <barcode>4607010246730</barcode>
-        <barcode>4650092542276</barcode>
-        <barcode>6900030063140</barcode>
-      </offer>
       <offer id="710040">
         <name>Мыльные пузыри на веревке, гигантские + видео</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2907100400007</barcode>
         <barcode>4607107854442</barcode>
         <barcode>4650718443222</barcode>
         <barcode>6907100400003</barcode>
       </offer>
-      <offer id="10885102">
-        <name>Соль для ванны, набор 3 шт. × 200 г, мандарин, яблочный пунш, имбирное печенье, URAL LAB</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900108851024</barcode>
-        <barcode>4620451699873</barcode>
-        <barcode>6900108851020</barcode>
+      <offer id="3488704">
+        <name>Настольная игра Лас Играс KIDS «Спаси кота», ловкость, 2-4 игрока, 3+</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2014474287773</barcode>
+        <barcode>2900034887043</barcode>
+        <barcode>4650613922808</barcode>
+        <barcode>4670314605558</barcode>
+        <barcode>6900034887049</barcode>
       </offer>
-      <offer id="10754498">
-        <name>Коллекционная фигурка «Железный зомби»</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900107544989</barcode>
-        <barcode>4660657737122</barcode>
-        <barcode>6900107544985</barcode>
+      <offer id="9105549">
+        <name>Ручка гелевая, бесстержневая, чёрная, узел 0.5 мм</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <oshiptag color="green">12</oshiptag>
+        <barcode>2900091055492</barcode>
+        <barcode>6900091055498</barcode>
       </offer>
-      <offer id="10929906">
-        <name>Фигурка полистоун «Золотая сова в короне», 10×10×16 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900109299061</barcode>
-        <barcode>6900109299067</barcode>
+      <offer id="11067977">
+        <name>Фигурка декоративная «Овечка Мая», неокрашенная, 7×4×5 см, белая</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900110679777</barcode>
+        <barcode>6900110679773</barcode>
       </offer>
-      <offer id="10871124">
-        <name>Магнитные закладки для книг, 8 шт. на подложке «Пиксели»</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900108711243</barcode>
-        <barcode>6900108711249</barcode>
+      <offer id="6710026">
+        <name>Удлинитель для комнатных гирлянд, 5 м, прозрачная нить, УМС-вилка</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900067100263</barcode>
+        <barcode>6900067100269</barcode>
       </offer>
-      <offer id="10421858">
-        <name>Макет оружия «Сувенирный пулемет. Red Dragon», 26 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900104218586</barcode>
-        <barcode>6900104218582</barcode>
+      <offer id="1080452">
+        <name>Гирлянда «Занавес» 1.5×1 м, IP20, прозрачная нить, 180 LED, свечение мульти, 8 режимов, 220 В</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900108045201</barcode>
+        <barcode>4650620560949</barcode>
+        <barcode>6900108045207</barcode>
       </offer>
-      <offer id="10848229">
-        <name>Настольная игра «Гиены нападают», 112 карт, 18+</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900108482297</barcode>
-        <barcode>6900108482293</barcode>
+      <offer id="4942115">
+        <name>Верхушка на ёлку «Морозная снежинка» 5.5×28 см, синий</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900049421157</barcode>
+        <barcode>6900049421153</barcode>
       </offer>
-      <offer id="765007">
-        <name>Подкова металл «Здоровья, счастья и добра», 7×7 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2907650070002</barcode>
-        <barcode>6907650070008</barcode>
+      <offer id="6261020">
+        <name>Сувенир «Ёлка с ячейками под подарки», 14.5×19.5 см, зелёная</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2007742974086</barcode>
+        <barcode>2011799003040</barcode>
+        <barcode>2900062610200</barcode>
+        <barcode>6900062610206</barcode>
       </offer>
-      <offer id="4435685">
-        <name>Робот интерактивный «Милый робот», световые и звуковые эффекты, русская озвучка, цвет зелёный</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900044356850</barcode>
-        <barcode>4670314668546</barcode>
-        <barcode>4670435335204</barcode>
-        <barcode>6900044356856</barcode>
+      <offer id="7666587">
+        <name>Противень Доляна Promo, 27×35 см, h=6 см, антипригарное покрытие, бордовый</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2019437441797</barcode>
+        <barcode>2036865325697</barcode>
+        <barcode>2900076665876</barcode>
+        <barcode>4630056672911</barcode>
+        <barcode>6900076665872</barcode>
       </offer>
-      <offer id="838327">
-        <name>Фартук кухонный «Королева на кухне»</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2001079118038</barcode>
-        <barcode>2908383270004</barcode>
-        <barcode>4630524877794</barcode>
-        <barcode>4650338113857</barcode>
-        <barcode>6908383270000</barcode>
+      <offer id="10871149">
+        <name>Подарочный набор новогодний, 5 шт. блок с раскраской, мини карандаши цветные</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900108711496</barcode>
+        <barcode>6900108711492</barcode>
       </offer>
-      <offer id="10477743">
-        <name>Письмо Деду Морозу, А4 «Зимняя почта»</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <oshiptag color="green">20</oshiptag>
-        <barcode>2900104777434</barcode>
-        <barcode>6900104777430</barcode>
+      <offer id="10870755">
+        <name>Новогодний набор «Кубический сюрприз», 4 книги + плакат, 3Д наклейки, очки, свечка, фигурки</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900108707550</barcode>
+        <barcode>4650613927766</barcode>
+        <barcode>6900108707556</barcode>
+        <barcode>9785002328895</barcode>
       </offer>
-      <offer id="10095835">
-        <name>Резиновая игрушка для ванны Крошка Я «Морская звезда», 12 см, с пищалкой</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900100958356</barcode>
-        <barcode>4610611759882</barcode>
-        <barcode>6900100958352</barcode>
+      <offer id="9143387">
+        <name>Мешок джутовый, 40×60 см, плотность 45×45 нитей, без завязок, Greengo</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900091433870</barcode>
+        <barcode>6900091433876</barcode>
       </offer>
-      <offer id="1868280">
-        <name>Медаль для награждения «3 место», d=7 см, с лентой, цвет золотой</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2002087451230</barcode>
-        <barcode>2900018682800</barcode>
-        <barcode>6900018682806</barcode>
+      <offer id="7116043">
+        <name>Дверной стопор LOCKLAND, цвет медь</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900071160437</barcode>
+        <barcode>6900071160433</barcode>
       </offer>
-      <offer id="5403355">
-        <name>Хвост накладной, волнистый волос, на крабе, 40(±5) см, 150 г, блонд(#HTY22)</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900054033550</barcode>
-        <barcode>6900054033556</barcode>
-      </offer>
-      <offer id="5307538">
-        <name>Пакет подарочный, упаковка, «Герб России», 32×26×12 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900053075384</barcode>
-        <barcode>6900053075380</barcode>
-      </offer>
-      <offer id="10832148">
-        <name>Серьги клипсы детские «Выбражулька. Сердце с блестками и кристальным кругом», розово-белые</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+      <offer id="646002">
+        <name>Футляр бархатный под кольцо и серьги «Роза» крупная, 6×5.5 см, красный, с белой вставкой</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <oshiptag color="green">2</oshiptag>
-        <barcode>2043326287586</barcode>
-        <barcode>2900108321480</barcode>
-        <barcode>6900108321486</barcode>
+        <barcode>2906460020009</barcode>
+        <barcode>6906460020005</barcode>
       </offer>
-      <offer id="10939263">
-        <name>Серьги-кольца «Жемчуг», d=10 см, №6, белые в золоте</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900109392632</barcode>
-        <barcode>6900109392638</barcode>
+      <offer id="9675463">
+        <name>Светодиодная игрушка на липучке «Снежинка» 11 см, батарейки LR44×3, свечение мульти</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900096754635</barcode>
+        <barcode>6900096754631</barcode>
       </offer>
-      <offer id="4685757">
-        <name>Серьги металл «Карибы», длинный прямоугольник, цвет серебро</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900046857577</barcode>
-        <barcode>6900046857573</barcode>
+      <offer id="3575349">
+        <name>Фляжка «Хотел стать космонавтом», 210 мл</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900035753491</barcode>
+        <barcode>6900035753497</barcode>
+      </offer>
+      <offer id="10443202">
+        <name>Блёстки пищевые КондиМир крупной фракции медные, 5 г</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2040460035103</barcode>
+        <barcode>2900104432029</barcode>
+        <barcode>6900104432025</barcode>
+      </offer>
+      <offer id="9760280">
+        <name>Блок-закладка с липким краем, 4 цвета, 8 блоков по 20 штук, 145×5 мм, флуоресцентные, пластиковые</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <oshiptag color="green">3</oshiptag>
+        <barcode>2900097602805</barcode>
+        <barcode>6900097602801</barcode>
+      </offer>
+      <offer id="11039681">
+        <name>Календарь 2027 «Здоровье без лекарств»</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900110396810</barcode>
+        <barcode>6900110396816</barcode>
+        <barcode>9785908004411</barcode>
+      </offer>
+      <offer id="11036892">
+        <name>Календарь 2027, перекидной 16×17 см, «Милые овечки»</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900110368923</barcode>
+        <barcode>4606782638767</barcode>
+        <barcode>6900110368929</barcode>
+      </offer>
+      <offer id="10903627">
+        <name>Набор многоразовых книг «Маша и Медведь. Волшебные уроки», 4 шт., с углублениями</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900109036277</barcode>
+        <barcode>6900109036273</barcode>
+        <barcode>9785002650576</barcode>
+      </offer>
+      <offer id="4935884">
+        <name>Серьги висячие «Геометрия», треугольники, цвет серебро, 12 см</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900049358842</barcode>
+        <barcode>6900049358848</barcode>
+      </offer>
+      <offer id="10904788">
+        <name>Серьги со стразами «Овал грань», красные в золоте</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900109047884</barcode>
+        <barcode>6900109047880</barcode>
       </offer>
       <offer id="11070076">
         <name>Серьги «Цветок» камелия, большие, бордовые в серебре</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2900110700761</barcode>
         <barcode>6900110700767</barcode>
       </offer>
-      <offer id="9679679">
-        <name>Серьги «Этника», круг в узорах, голубые в чернёном серебре</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900096796796</barcode>
-        <barcode>6900096796792</barcode>
-      </offer>
-      <offer id="1218346">
-        <name>Лента атласная, 40 мм, 23±1 м, синяя №40</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+      <offer id="11068997">
+        <name>Серьги «Цветок» камелия, маленькие, бордовые в серебре</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <oshiptag color="green">2</oshiptag>
-        <barcode>2900012183464</barcode>
-        <barcode>6900012183460</barcode>
+        <barcode>2900110689974</barcode>
+        <barcode>6900110689970</barcode>
       </offer>
-      <offer id="4166964">
-        <name>Интерьерная кукла текстильная «Мышка в бежевом свитере и розовой юбочке», 62×14×16 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900041669649</barcode>
-        <barcode>6900041669645</barcode>
+      <offer id="10317839">
+        <name>Адвент - календарь новогодний с игрушками «Минифигуры. Мишки», детский, 12 окошек с подарками</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900103178393</barcode>
+        <barcode>6900103178399</barcode>
       </offer>
-      <offer id="1260726">
-        <name>Набор инструментов для придания формы фоамирану 4 шт. 14×7 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900012607267</barcode>
-        <barcode>6900012607263</barcode>
+      <offer id="913199">
+        <name>Пищащая игрушка для собак «Большая утка», 18 см, винил, оранжевая</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2037041808348</barcode>
+        <barcode>2909131990007</barcode>
+        <barcode>6909131990003</barcode>
       </offer>
-      <offer id="2746211">
-        <name>Шкатулка для украшений «Сундук. Карта странника», для мелочи, дерево, 10.5×15×9 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900027462110</barcode>
-        <barcode>6900027462116</barcode>
+      <offer id="1121878">
+        <name>Набор для специй на подставке «Земляничка», 15×15×6 см, дерево, хохлома, МИКС</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900011218785</barcode>
+        <barcode>6900011218781</barcode>
       </offer>
-      <offer id="4378341">
-        <name>Папка для дипломных работ (Без надписи), бумвинил, гребешки/сутаж, без бумаги, чёрная, (вместимость до 150 листов)</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900043783411</barcode>
-        <barcode>4646000063872</barcode>
-        <barcode>6900043783417</barcode>
-      </offer>
-      <offer id="5004071">
-        <name>Коробка подарочная новогодняя складная «Волшебство», 31×24.5×8 см, Новый год</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900050040712</barcode>
-        <barcode>6900050040718</barcode>
-      </offer>
-      <offer id="10534463">
-        <name>Кольцо для карниза, с зажимом «Ракушка», d = 32/36 мм, 20 шт., цвет золотой</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900105344635</barcode>
-        <barcode>6900105344631</barcode>
-      </offer>
-      <offer id="9440446">
-        <name>Стела «Самая лучшая учительница»</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <oshiptag color="green">2</oshiptag>
-        <barcode>2900094404464</barcode>
-        <barcode>6900094404460</barcode>
-      </offer>
-      <offer id="3567746">
-        <name>Ручки капиллярные, 0.4 мм, 10 цветов, тонкая линия</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900035677469</barcode>
-        <barcode>6900035677465</barcode>
-      </offer>
-      <offer id="9258602">
-        <name>Звонок настольный «Кнопка управления мужем», 7.5×7.5×6 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900092586025</barcode>
-        <barcode>6900092586021</barcode>
-      </offer>
-      <offer id="10126382">
-        <name>Звонок настольный «Хочу есть!», 7.5×7.5×6 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900101263824</barcode>
-        <barcode>6900101263820</barcode>
-      </offer>
-      <offer id="1269058">
-        <name>Готовальня Calligrata, 6 предметов (2 циркуля: 150 мм, 100 мм, грифель, рейсфедер, 2 удлинителя), в пластиковом пенале</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900012690580</barcode>
-        <barcode>6900012690586</barcode>
-      </offer>
-      <offer id="10319888">
-        <name>Раскраска с заданиями «Щенки на миссии», А4, 36 стр.</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900103198889</barcode>
-        <barcode>6900103198885</barcode>
-        <barcode>9785002323418</barcode>
-      </offer>
-      <offer id="7025575">
-        <name>Термос «Лучший рыбак», 500 мл, с кружкой, 6.5×24 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900070255752</barcode>
-        <barcode>6900070255758</barcode>
-      </offer>
-      <offer id="7722490">
-        <name>Антигравитационная машинка Wall Racer, радиоуправление, ездит по стенам, работает от аккумулятора, цвет синий</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900077224904</barcode>
-        <barcode>4650613921993</barcode>
-        <barcode>4670314611863</barcode>
-        <barcode>6900077224900</barcode>
-      </offer>
-      <offer id="9196722">
-        <name>Фигурка полистоун «Влюблённые на двойном сердце», песочный, 7.5×17.5×25 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900091967221</barcode>
-        <barcode>4660712388702</barcode>
-        <barcode>6900091967227</barcode>
-      </offer>
-      <offer id="2589018">
-        <name>Машина радиоуправляемая «Пожарная охрана», стреляет водой, световые эффекты, работает от аккумулятора</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2001689521914</barcode>
-        <barcode>2900025890182</barcode>
-        <barcode>4650613949287</barcode>
-        <barcode>4670314611818</barcode>
-        <barcode>6900025890188</barcode>
-      </offer>
-      <offer id="5231496">
-        <name>Большой набор «Для сортировки», 6 в 1, 3+</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900052314965</barcode>
-        <barcode>4670314645011</barcode>
-        <barcode>4670435341076</barcode>
-        <barcode>6900052314961</barcode>
+      <offer id="11034361">
+        <name>Фигурка декоративная «Барашек - белое облако, с голубым цветочком», 5×8×8.5 см</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900110343616</barcode>
+        <barcode>6900110343612</barcode>
       </offer>
       <offer id="1126714">
         <name>Учебно-игровое пособие Корвет «Логические блоки Дьенеша», 48 фигур</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2900011267141</barcode>
         <barcode>4680000430012</barcode>
         <barcode>6900011267147</barcode>
       </offer>
-      <offer id="10367535">
-        <name>Развивающий набор «Лого блинчики», 20 карточек, 5+</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900103675359</barcode>
-        <barcode>4670435360688</barcode>
-        <barcode>6900103675355</barcode>
-      </offer>
-      <offer id="115021">
-        <name>Набор оружия «Ниндзя», 7 предметов</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2901150210005</barcode>
-        <barcode>4670314666160</barcode>
-        <barcode>4670435332838</barcode>
-        <barcode>6901150210001</barcode>
-      </offer>
-      <offer id="9643788">
-        <name>Акваковрик надувной развивающий водный коврик Крошка Я «Морской мир», 68×50 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900096437880</barcode>
-        <barcode>4620588827194</barcode>
-        <barcode>4670435370083</barcode>
-        <barcode>6900096437886</barcode>
-      </offer>
-      <offer id="9354632">
-        <name>Книга в твёрдом переплёте «Первая книга рецептов», 80 стр.</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900093546325</barcode>
-        <barcode>6900093546321</barcode>
-        <barcode>9785001925613</barcode>
-      </offer>
-      <offer id="9622116">
-        <name>Игрушка для детей «Slime лаборатория» Влад А4, магнитный, 100 г</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900096221168</barcode>
-        <barcode>4610092610894</barcode>
-        <barcode>6900096221164</barcode>
-      </offer>
       <offer id="10331421">
         <name>Набор для опытов «Классные эксперименты», 8в1</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2900103314210</barcode>
         <barcode>6900103314216</barcode>
       </offer>
-      <offer id="10881134">
-        <name>Робот-трансформер «Космобот», собирается из 5 машинок, подвижные детали</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900108811349</barcode>
-        <barcode>4650613946170</barcode>
-        <barcode>6900108811345</barcode>
-      </offer>
-      <offer id="4444773">
-        <name>Раствор для мыльных пузырей, 5000 мл</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2002723458005</barcode>
-        <barcode>2900044447732</barcode>
-        <barcode>4610611750919</barcode>
-        <barcode>4620253519324</barcode>
-        <barcode>4630061901808</barcode>
-        <barcode>4640643813962</barcode>
-        <barcode>6900044447738</barcode>
-      </offer>
       <offer id="4441299">
         <name>Шпионская игрушка «Очки ночного видения», работают от батареек</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2900044412990</barcode>
         <barcode>4670314667556</barcode>
         <barcode>4670435328572</barcode>
         <barcode>6900044412996</barcode>
       </offer>
-      <offer id="9242112">
-        <name>Автомат Калашникова 47, стреляет орбизами 7-8 мм</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900092421128</barcode>
-        <barcode>4620588826050</barcode>
-        <barcode>4670314659964</barcode>
-        <barcode>4670435343445</barcode>
-        <barcode>6900092421124</barcode>
-      </offer>
-      <offer id="7690078">
-        <name>Книги «Найди лишнее и найди общее», набор 8 шт. по 24 стр.</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2000177052503</barcode>
-        <barcode>2000334846051</barcode>
-        <barcode>2900076900786</barcode>
-        <barcode>6900076900782</barcode>
-      </offer>
-      <offer id="539085">
-        <name>Фломастеры 6 цветов BLOWPENS, с трафаретами</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2039076464650</barcode>
-        <barcode>2905390850007</barcode>
-      </offer>
-      <offer id="9667036">
-        <name>Вертолёт радиоуправляемый «Воздушный драйв», управление жестами</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900096670362</barcode>
-        <barcode>4660573819056</barcode>
-        <barcode>4670314617360</barcode>
-        <barcode>6900096670368</barcode>
-      </offer>
       <offer id="7120619">
         <name>Стол с конструктором и отсеком для хранения KIDS HOME TOYS, 56 деталей</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2014591256225</barcode>
         <barcode>2900071206197</barcode>
         <barcode>4670314611184</barcode>
@@ -1359,22 +988,22 @@
       </offer>
       <offer id="9186015">
         <name>Пульки 6 мм, цвет серебристый, в пакете, 2000 шт.</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2900091860157</barcode>
         <barcode>6900091860153</barcode>
       </offer>
       <offer id="601370">
         <name>Падающая башня для пар ECSTAS «Территория соблазна», с плёткой и фантами, 54 бруска, 18+</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2906013700006</barcode>
         <barcode>6906013700002</barcode>
       </offer>
       <offer id="9615021">
         <name>Адвент - календарь детский «Снежный дрифт», с машинками, набор, 12 окошек с подарками, новогодний</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2900096150215</barcode>
         <barcode>4660573811906</barcode>
         <barcode>4670314669123</barcode>
@@ -1382,8 +1011,8 @@
       </offer>
       <offer id="2920439">
         <name>Железная дорога «Экспресс рейс», работает от батареек</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2900029204398</barcode>
         <barcode>4630718342190</barcode>
         <barcode>4660573818936</barcode>
@@ -1392,16 +1021,16 @@
       </offer>
       <offer id="1522057">
         <name>Детское оружие Автомат пневматический «Смерч»</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2900015220579</barcode>
         <barcode>4640712700513</barcode>
         <barcode>6900015220575</barcode>
       </offer>
       <offer id="5246354">
         <name>Набор для опытов «Сейф»</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2900052463540</barcode>
         <barcode>4670314662735</barcode>
         <barcode>4670435302565</barcode>
@@ -1409,8 +1038,8 @@
       </offer>
       <offer id="3555237">
         <name>Краситель «КОНТРАСТ» чёрный, 10 г</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <oshiptag color="green">2</oshiptag>
         <barcode>2900035552377</barcode>
         <barcode>4607007505048</barcode>
@@ -1418,15 +1047,15 @@
       </offer>
       <offer id="9258596">
         <name>Звонок настольный «Сексуальная тревога», 7.5×7.5×6 см, 18+</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2900092585967</barcode>
         <barcode>6900092585963</barcode>
       </offer>
       <offer id="2619114">
         <name>Аквариумная рыбка «Клоун», плавает в воде, работает от батареек</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2900026191141</barcode>
         <barcode>4660573817434</barcode>
         <barcode>4670314601741</barcode>
@@ -1434,8 +1063,8 @@
       </offer>
       <offer id="7878700">
         <name>Музыкальная игрушка ZABIAKA «Единорог», световые и звуковые эффекты, машет крыльями, розовая</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2029723772634</barcode>
         <barcode>2900078787002</barcode>
         <barcode>4630524876599</barcode>
@@ -1444,15 +1073,25 @@
       </offer>
       <offer id="6935246">
         <name>Кубики - дайсы для ДнД Время игры «Мрамор», набор 7 шт.</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2900069352462</barcode>
         <barcode>6900069352468</barcode>
       </offer>
+      <offer id="9242112">
+        <name>Автомат Калашникова 47, стреляет орбизами 7-8 мм</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900092421128</barcode>
+        <barcode>4620588826050</barcode>
+        <barcode>4670314659964</barcode>
+        <barcode>4670435343445</barcode>
+        <barcode>6900092421124</barcode>
+      </offer>
       <offer id="1127255">
         <name>Набор для опытов «Отпечатки пальцев»</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2900011272558</barcode>
         <barcode>4670314655348</barcode>
         <barcode>4670435304644</barcode>
@@ -1460,8 +1099,8 @@
       </offer>
       <offer id="9702757">
         <name>Робот GRAVITONE, свет, звук, стреляет, на батарейках, русская озвучка, зелёный</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2900097027578</barcode>
         <barcode>4607940425267</barcode>
         <barcode>4650613912038</barcode>
@@ -1469,53 +1108,203 @@
       </offer>
       <offer id="10935483">
         <name>WOOW TOYS Волчок с запуском ULTRASPIN, бластер + волчок</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <barcode>2900109354838</barcode>
         <barcode>4670435364037</barcode>
         <barcode>6900109354834</barcode>
       </offer>
-      <offer id="7389877">
-        <name>Часы настенные интерьерные, бесшумные, плавный ход, d=30.5 см, от батарейки 1хАА</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900073898772</barcode>
-        <barcode>6900073898778</barcode>
+      <offer id="9668620">
+        <name>Энциклопедия в твёрдом переплёте «Профессии», 48 стр.</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900096686202</barcode>
+        <barcode>6900096686208</barcode>
+        <barcode>9785001927532</barcode>
       </offer>
-      <offer id="5459172">
-        <name>Костюм для девочки: боди, брюки, шапка, «Крошка Я. Зайчик», рост 74-80 см</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900054591722</barcode>
-        <barcode>4650338740138</barcode>
-        <barcode>6900054591728</barcode>
+      <offer id="9873215">
+        <name>Очки ночного видения «Шпионы», с проектором</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2909873215000</barcode>
+        <barcode>4670314666511</barcode>
+        <barcode>4670435333187</barcode>
+        <barcode>6909873215006</barcode>
       </offer>
-      <offer id="5078169">
-        <name>Носки женские новогодние KAFTAN «С Новым Годом!», набор 5 пар, размер 36-40 (23-25 см)</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2900050781691</barcode>
-        <barcode>4650338571671</barcode>
-        <barcode>4660711608917</barcode>
-        <barcode>6900050781697</barcode>
+      <offer id="671446">
+        <name>Калейдоскоп «Созвездие», 20 см, МИКС</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2906714460001</barcode>
+        <barcode>4670314616653</barcode>
+        <barcode>4670435336164</barcode>
+        <barcode>6906714460007</barcode>
       </offer>
-      <offer id="3590381">
-        <name>Чайник со свистком, 3.5 л, нержавеющая сталь, хромированный</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
-        <barcode>2019437484084</barcode>
-        <barcode>2038157680996</barcode>
-        <barcode>2900035903810</barcode>
-        <barcode>4660712349147</barcode>
-        <barcode>6900035903816</barcode>
+      <offer id="5465074">
+        <name>Книга с наклейками «Загадки космоса», 16 стр.</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2003930532069</barcode>
+        <barcode>2009347503012</barcode>
+        <barcode>2900054650740</barcode>
+        <barcode>6900054650746</barcode>
+        <barcode>9785001456605</barcode>
       </offer>
-      <offer id="7354112">
-        <name>Косметичка на молнии, с ручкой «Коты», разноцветная</name>
-        <oshiptag color="yellow">23.12</oshiptag>
-        <oshiptag color="blue">23.12.26</oshiptag>
+      <offer id="1818302">
+        <name>Набор шпателей ТУНДРА, «японские», пластиковые, 50-80-100-120 мм, 4 шт.</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900018183024</barcode>
+        <barcode>6900018183020</barcode>
+      </offer>
+      <offer id="10610702">
+        <name>Новогодний подарочный набор косметики «Уютные мгновения»: гель для душа 300 мл и мист для тела 88 мл, URAL LAB</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900106107024</barcode>
+        <barcode>4620451694540</barcode>
+        <barcode>6900106107020</barcode>
+      </offer>
+      <offer id="3883847">
+        <name>Карандаши Calligrata, цветные, акварельные, 24 цвета</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900038838478</barcode>
+        <barcode>6900038838474</barcode>
+      </offer>
+      <offer id="7112637">
+        <name>Тесьма декоративная с помпонами, 25±5 мм, 9.1±0.5 м, зелёная</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900071126372</barcode>
+        <barcode>6900071126378</barcode>
+      </offer>
+      <offer id="10158717">
+        <name>Сумка пляжная женская SL Home, ручное плетение, хлопок, 27×48 см</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900101587173</barcode>
+        <barcode>6900101587179</barcode>
+      </offer>
+      <offer id="4789557">
+        <name>Миска для грызунов «Апельсинка», 30 мл, 7.7×2.3 см, керамика, оранжевая</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2028846564713</barcode>
+        <barcode>2037282404170</barcode>
+        <barcode>2900047895578</barcode>
+        <barcode>6900047895574</barcode>
+      </offer>
+      <offer id="4378341">
+        <name>Папка для дипломных работ (Без надписи), бумвинил, гребешки/сутаж, без бумаги, чёрная, (вместимость до 150 листов)</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900043783411</barcode>
+        <barcode>4646000063872</barcode>
+        <barcode>6900043783417</barcode>
+      </offer>
+      <offer id="1399216">
+        <name>Кисти для рисования, 5 штук, круглые, латекс, большие, МИКС</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900013992164</barcode>
+        <barcode>6900013992160</barcode>
+      </offer>
+      <offer id="10126382">
+        <name>Звонок настольный «Хочу есть!», 7.5×7.5×6 см</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900101263824</barcode>
+        <barcode>6900101263820</barcode>
+      </offer>
+      <offer id="10084663">
+        <name>Цветы искусственные «Орхидея экстра галант», h=60 см, d=8 см, белые</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900100846639</barcode>
+        <barcode>6900100846635</barcode>
+      </offer>
+      <offer id="10225471">
+        <name>Тесьма трикотажная лампас 25 мм, 9.1±0.5 м, цвет серебряный</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900102254715</barcode>
+        <barcode>6900102254711</barcode>
+      </offer>
+      <offer id="10126381">
+        <name>Звонок настольный «Требую внимания!», 7.5×7.5×6 см</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900101263817</barcode>
+        <barcode>6900101263813</barcode>
+      </offer>
+      <offer id="10877622">
+        <name>Фигурка полистоун «Малыш в вязаном наряде на мини-лыжах», 8.5×8×17.5 см</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900108776228</barcode>
+        <barcode>6900108776224</barcode>
+      </offer>
+      <offer id="10319887">
+        <name>Раскраска «Вокруг мира», с цветным фоном, А4, 36 стр.</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900103198872</barcode>
+        <barcode>6900103198878</barcode>
+        <barcode>9785002323425</barcode>
+      </offer>
+      <offer id="10538152">
+        <name>Декор «Ёлочка нарядная», украшенная пластиковыми шариками, на подставке, 7×7×15 см</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900105381524</barcode>
+        <barcode>6900105381520</barcode>
+      </offer>
+      <offer id="9866300">
+        <name>Фломастеры 18 цветов Calligrata, в блистере</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
         <oshiptag color="green">2</oshiptag>
-        <barcode>2900073541128</barcode>
-        <barcode>6900073541124</barcode>
+        <barcode>2909866300003</barcode>
+        <barcode>6909866300009</barcode>
+      </offer>
+      <offer id="7060670">
+        <name>Ошейник кожаный на синтепоне, безразмерный, 65×3 см, ОШ 22-55 см, красный</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2037082263755</barcode>
+        <barcode>2900070606707</barcode>
+        <barcode>6900070606703</barcode>
+      </offer>
+      <offer id="1260726">
+        <name>Набор инструментов для придания формы фоамирану 4 шт. 14×7 см</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900012607267</barcode>
+        <barcode>6900012607263</barcode>
+      </offer>
+      <offer id="5078161">
+        <name>Носки новогодние мужские KAFTAN «Кот», размер 41-44 (27-29 см), красные</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900050781615</barcode>
+        <barcode>4650338306150</barcode>
+        <barcode>6900050781611</barcode>
+      </offer>
+      <offer id="505130">
+        <name>Макет оружия «Сувенирная катана на подставке», бежевые ножны под змеиную кожу, 47 см</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2905051300001</barcode>
+      </offer>
+      <offer id="10514615">
+        <name>Шарф женский двусторонний MIST, зелёный, молочный, размер 47×226 см</name>
+        <oshiptag color="yellow">24.12</oshiptag>
+        <oshiptag color="blue">24.12.26</oshiptag>
+        <barcode>2900105146154</barcode>
+        <barcode>4640671241171</barcode>
+        <barcode>4650338109379</barcode>
+        <barcode>6900105146150</barcode>
       </offer>
     </offers>
   </shop>
